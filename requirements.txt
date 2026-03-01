@@ -1,0 +1,3 @@
+PyQt6>=6.6.0
+mutagen>=1.47.0
+send2trash>=1.8.0
